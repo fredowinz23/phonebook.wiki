@@ -1,4 +1,4 @@
-#Issue Rules
+# Issue Rules
 
 ### Project
  * Collect issues into a single project and create a branch for this project
